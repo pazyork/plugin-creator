@@ -1,8 +1,10 @@
 # Plugin Creator
 
-`plugin-creator` is an English-first Agent Skill for building, reviewing, and debugging OpenClaw plugins.
+Build and debug OpenClaw plugins, hooks, tools, skills, and slash commands.
 
-It is designed to help users understand not only the SDK details, but also the design philosophy behind:
+`plugin-creator` is an English-first Agent Skill for building, reviewing, and debugging OpenClaw plugins with clearer reasoning, cleaner boundaries, and stronger validation before install.
+
+It is designed to teach both the SDK details and the design philosophy behind:
 
 - hooks
 - tools
@@ -11,6 +13,14 @@ It is designed to help users understand not only the SDK details, but also the d
 - plugin structure
 - validation before install
 - failure handling and debugging
+
+## At a glance
+
+- explains **when** a feature belongs in a hook, tool, skill, or command
+- teaches how to split one user request into the smallest correct plugin boundary
+- includes a practical pre-install validation gate
+- ships English-first reference docs plus a bundled example plugin snapshot
+- helps debug “plugin loaded, but still not usable” problems
 
 ## What this skill is for
 
@@ -36,6 +46,16 @@ The skill teaches:
 - how to verify manifest, registration, runtime, and surface behavior separately
 - how to handle abnormal cases instead of designing only for the happy path
 
+## Who this is for
+
+This repository is useful if you are:
+
+- building your first OpenClaw plugin
+- migrating plugin ideas from prompts into a real plugin package
+- trying to understand hook vs tool vs skill vs slash command boundaries
+- preparing a plugin for local install or remote handoff
+- debugging why a plugin looks registered but is still unavailable at runtime
+
 ## Repository layout
 
 ```text
@@ -60,11 +80,24 @@ The skill teaches:
 - In-repo example map and bundled example plugin snapshot
 - Practical debugging and failure-handling guidance
 
-## Recommended description
+## How to use
+
+1. Start with `SKILL.md`
+2. Jump into the matching reference guide based on your task
+3. Use the example snapshot in `references/observability-lab-source/` when you need a concrete plugin layout
+4. Validate manifest, registration, runtime, and surface behavior separately before install
+
+## Search-friendly repository description
 
 If you want a short GitHub repository description, use:
 
 > Build and debug OpenClaw plugins, hooks, tools, skills, and slash commands.
+
+## License
+
+This project is released under the MIT License.
+
+That means commercial use is allowed, but the copyright notice and license text must stay included in copies or substantial portions of the project.
 
 ## Related OpenClaw docs
 
